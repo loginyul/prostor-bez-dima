@@ -2,6 +2,10 @@
 
 const translations = {
   sr: {
+    "authorName": "Јулија Логинова",
+    "navHome": "О ауторки",
+    "navGame": "Лов на лисице",
+    "navSign": "Простор без дима",
     previewLabel: "ВИЗУЕЛИЗАЦИЈЕ",
     previewTitle: "Овако знак изгледа на стаклу.",
     previewIntro: "Са провидним деловима или на белој позадини — упоредите два начина штампе.",
@@ -19,7 +23,7 @@ const translations = {
     whiteFallback: "Ако штампарија не може да штампа са провидним деловима или вам такав начин штампе из неког другог разлога не одговара, знак можете одштампати на белој позадини — као на другој визуелизацији.",
     allProjects: "Сви пројекти ауторке",
     htmlLang: "sr-Cyrl", pageTitle: "Простор без дима — знак за преузимање",
-    description: "Знак за просторе без дима и просторије са пречишћеним ваздухом. Преузмите AI и PNG. Ауторка: IULIIA LOGINOVA. Слободна употреба уз CC BY 4.0.",
+    description: "Знак за просторе без дима и просторије са пречишћеним ваздухом. Преузмите AI и PNG. Ауторка: Јулија Логинова. Слободна употреба уз CC BY 4.0.",
     skip: "Пређи на садржај", eyebrow: "ЗНАК ЗА ЧИСТ ВАЗДУХ", title: "Простор<br><span>без дима.</span>",
     intro: "За места у којима се не пуши и просторије са пречишћеним ваздухом. Мали знак бриге о ваздуху који делимо.",
     venues: "За кафиће, канцеларије, студије и ваше омиљено место.",
@@ -35,10 +39,14 @@ const translations = {
     printText: "За штампу користите AI. Провидне делове оставите без боје и беле подлоге; беле елементе одштампајте белом бојом. Ако се знак лепи изнутра, а чита споља, договорите страну лепљења, огледалну штампу и редослед слојева. Проверите пробни отисак пре тиража.",
     licenseTitle: "Користите.<br>Преведите. Поделите.",
     licenseText: "Знак можете бесплатно штампати, делити и мењати, укључујући комерцијалну употребу. Слободно преведите натпис или замените његов текст.",
-    attribution: "Наведите ауторку IULIIA LOGINOVA, приложите линк ка извору и лиценци и назначите измене, ако их има.",
+    attribution: "Наведите ауторку Јулију Логинову, приложите линк ка извору и лиценци и назначите измене, ако их има.",
     licenseLink: "О лиценци", sourceLink: "Извор и све датотеке", createdBy: "Ауторка знака", footer: "Чист ваздух је за све."
   },
   ru: {
+    "authorName": "Юлия Логинова",
+    "navHome": "Визитка автора",
+    "navGame": "Охота на лис",
+    "navSign": "Простор без дыма",
     previewLabel: "ВИЗУАЛИЗАЦИИ",
     previewTitle: "Так знак выглядит на стекле.",
     previewIntro: "С прозрачными участками или на белом фоне — сравните два варианта печати.",
@@ -56,7 +64,7 @@ const translations = {
     whiteFallback: "Если типография не может напечатать с прозрачными участками или такой способ печати не подходит по другим причинам, знак можно напечатать на белом фоне — как на второй визуализации.",
     allProjects: "Все проекты автора",
     htmlLang: "ru", pageTitle: "Простор без дима — скачать знак",
-    description: "Знак для мест, где не курят, и помещений с очищенным воздухом. Скачать AI и PNG. Автор: IULIIA LOGINOVA. Свободное использование по CC BY 4.0.",
+    description: "Знак для мест, где не курят, и помещений с очищенным воздухом. Скачать AI и PNG. Автор: Юлия Логинова. Свободное использование по CC BY 4.0.",
     skip: "Перейти к содержимому", eyebrow: "ЗНАК ЧИСТОГО ВОЗДУХА", title: "Пространство<br><span>без дыма.</span>",
     intro: "Для мест, где не курят, и помещений с очищенным воздухом. Небольшой знак заботы о воздухе, которым мы дышим вместе.",
     venues: "Для кафе, офисов, студий и вашего любимого места.",
@@ -72,10 +80,14 @@ const translations = {
     printText: "Для печати используйте AI. Оставьте прозрачные области без краски и белой подложки; белые элементы напечатайте белой краской. Если наклейка крепится изнутри для чтения снаружи, согласуйте сторону приклеивания, зеркальную печать и порядок слоёв. Перед тиражом проверьте пробный отпечаток.",
     licenseTitle: "Используйте.<br>Переводите. Делитесь.",
     licenseText: "Знак можно бесплатно печатать, распространять и изменять, в том числе в коммерческих целях. Надпись можно переводить на другой язык или менять её текст.",
-    attribution: "Укажите автора IULIIA LOGINOVA, приложите ссылки на источник и лицензию и отметьте изменения, если они есть.",
+    attribution: "Укажите автора Юлию Логинову, приложите ссылки на источник и лицензию и отметьте изменения, если они есть.",
     licenseLink: "Условия лицензии", sourceLink: "Исходник и все файлы", createdBy: "Автор знака", footer: "Чистый воздух — для всех."
   },
   en: {
+    "authorName": "Yuliya Loginova",
+    "navHome": "Creator’s website",
+    "navGame": "Fox Hunting",
+    "navSign": "Smoke-Free Space",
     previewLabel: "VISUALIZATIONS",
     previewTitle: "See the sign on glass.",
     previewIntro: "With transparent areas or on a white background — compare two printing options.",
@@ -93,7 +105,7 @@ const translations = {
     whiteFallback: "If your print shop cannot print with transparent areas, or this printing method does not suit your needs for another reason, you can print the sign on a white background — as shown in the second visualization.",
     allProjects: "All projects by the creator",
     htmlLang: "en", pageTitle: "Smoke-Free Space — download the sign",
-    description: "A friendly sign for smoke-free spaces and spaces with purified air. Download AI and PNG. Created by IULIIA LOGINOVA. Free to use under CC BY 4.0.",
+    description: "A friendly sign for smoke-free spaces and spaces with purified air. Download AI and PNG. Created by Yuliya Loginova. Free to use under CC BY 4.0.",
     skip: "Skip to content", eyebrow: "A SIGN FOR CLEAN AIR", title: "A space<br><span>without smoke.</span>",
     intro: "For smoke-free places and indoor spaces with purified air. A small sign of care for the air we share.",
     venues: "For cafés, offices, studios and your favourite place.",
@@ -109,7 +121,7 @@ const translations = {
     printText: "Use the AI file for printing. Leave transparent areas free of ink and white underbase; print white elements in white ink. For a sticker applied inside a window and read from outside, agree the adhesive side, reverse printing and layer order with your printer. Check a printed proof before production.",
     licenseTitle: "Use it.<br>Translate it. Share it.",
     licenseText: "You may print, share and modify the sign free of charge, including for commercial use. Feel free to translate the lettering or replace its text.",
-    attribution: "Credit IULIIA LOGINOVA, link to the source and licence, and indicate any changes you make.",
+    attribution: "Credit Yuliya Loginova, link to the source and licence, and indicate any changes you make.",
     licenseLink: "Licence terms", sourceLink: "Source & all files", createdBy: "Sign created by", footer: "Clean air is for everyone."
   }
 };
@@ -122,6 +134,8 @@ function setLanguage(language, updateUrl = true) {
   document.documentElement.lang = text.htmlLang;
   document.title = text.pageTitle;
   document.querySelector('meta[name="description"]').content = text.description;
+  document.querySelector('meta[property="og:title"]').content = text.pageTitle;
+  document.querySelector('meta[property="og:description"]').content = text.description;
   document.querySelectorAll("[data-i18n]").forEach(element => {
     const key = element.dataset.i18n;
     if (htmlKeys.has(key)) element.innerHTML = text[key];
@@ -139,7 +153,9 @@ function setLanguage(language, updateUrl = true) {
   document.getElementById("license-link").href = languageKey === "ru"
     ? "https://creativecommons.org/licenses/by/4.0/deed.ru"
     : "https://creativecommons.org/licenses/by/4.0/";
-  document.querySelector('.all-projects').href = 'https://loginyul.github.io/?lang=' + languageKey;
+  document.querySelectorAll('[data-project-link]').forEach(link => {
+    const url = new URL(link.href); url.searchParams.set('lang', languageKey); link.href = url.href;
+  });
   try { localStorage.setItem('loginyul-language', languageKey); } catch (_) {}
   if (updateUrl) {
     const url = new URL(window.location.href);
@@ -205,3 +221,20 @@ function initialLanguage() {
 }
 window.addEventListener('pageshow', () => setLanguage(initialLanguage(), false));
 setLanguage(initialLanguage(), false);
+
+const authorProjects = document.querySelector('.author-projects');
+if (authorProjects) {
+document.addEventListener('click', event => {
+  if (!authorProjects.contains(event.target)) authorProjects.open = false;
+});
+authorProjects.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && authorProjects.open) {
+    authorProjects.open = false;
+    authorProjects.querySelector('summary').focus();
+  }
+});
+authorProjects.addEventListener('focusout', event => {
+  if (event.relatedTarget && !authorProjects.contains(event.relatedTarget)) authorProjects.open = false;
+});
+
+}
